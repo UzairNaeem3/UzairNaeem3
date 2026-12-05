@@ -18,16 +18,37 @@ I build AI systems end to end, from serving open models to shipping agents and R
 
 ## 🧩 Highlights
 
-| Highlight | What I did |
-|:--|:--|
-| **🏢 Enterprise AI platform** | Private ChatGPT-style platform. I own the architecture and lead a team of 5 |
-| **📚 Large-scale RAG** | 16TB pipeline with semantic chunking, hybrid search and per-department access |
-| **🎙️ Voice AI agents** | Vapi and LangGraph workflows that automate outbound business calls |
-| **🧠 Fine-tuning and inference** | LoRA / QLoRA, AWQ and 4-bit quantization, throughput and latency benchmarks |
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>🏢 Enterprise AI platform</b><br>
+Private ChatGPT-style platform. I own the architecture and lead the team<br>
+<sub><code>Multi-agent · MCP · RAG</code></sub>
+</td>
+<td width="50%" valign="top">
+<b>📚 Large-scale RAG</b><br>
+16TB pipeline with per-department access control<br>
+<sub><code>Semantic chunking · Hybrid search</code></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>🎙️ Voice AI agents</b><br>
+Automated outbound business calls<br>
+<sub><code>Vapi · LangGraph</code></sub>
+</td>
+<td width="50%" valign="top">
+<b>🧠 Fine-tuning and inference</b><br>
+Smaller, faster models with measured throughput and latency<br>
+<sub><code>LoRA / QLoRA · AWQ · 4-bit</code></sub>
+</td>
+</tr>
+</table>
 
 ## ⚙️ How I think about building agents
 
-<p align="center"><img src="assets/harness.svg" alt="My blueprint for a modern agent harness" width="100%"></p>
+<p align="center"><a href="https://uzairnaeem3.github.io/UzairNaeem3/"><img src="assets/harness.svg" alt="My agent harness" width="100%"></a></p>
+<p align="center"><a href="https://uzairnaeem3.github.io/UzairNaeem3/">Open the interactive version</a></p>
 
 ## 🧪 Learning in public
 
@@ -35,10 +56,6 @@ I build AI systems end to end, from serving open models to shipping agents and R
 
 - ✅ CNNs, attention and Transformers
 - 🔄 BERT and Mixture-of-Experts
-
-## 🗺️ Journey
-
-<p align="center"><img src="assets/journey.svg" alt="My journey" width="100%"></p>
 
 ## 🛠️ Tech stack
 
