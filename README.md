@@ -78,9 +78,11 @@ Smaller, faster models with measured throughput and latency<br>
 <td align="center" width="10%"><a href="https://python.langchain.com/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/langchain-color.svg" alt="LangChain" width="28" height="28"><br><sub>LangChain</sub></a></td>
 <td align="center" width="10%"><a href="https://modelcontextprotocol.io/"><img src="https://cdn.simpleicons.org/modelcontextprotocol/181717/ffffff" alt="MCP" width="28" height="28"><br><sub>MCP</sub></a></td>
 <td align="center" width="10%"><a href="https://docs.llamaindex.ai/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/llamaindex-color.svg" alt="LlamaIndex" width="28" height="28"><br><sub>LlamaIndex</sub></a></td>
+<td align="center" width="10%"><a href="https://platform.openai.com/docs"><picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/openai.png" alt="OpenAI" width="28" height="28"></picture><br><sub>OpenAI</sub></a></td>
 <td align="center" width="10%"><a href="https://docs.claude.com/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" alt="Claude" width="28" height="28"><br><sub>Claude</sub></a></td>
 <td align="center" width="10%"><a href="https://ai.google.dev/gemini-api/docs"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" alt="Gemini" width="28" height="28"><br><sub>Gemini</sub></a></td>
-<td colspan="3"></td>
+<td align="center" width="10%"><a href="https://docs.x.ai/"><picture><source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/grok.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/dark/grok.png" alt="Grok" width="28" height="28"></picture><br><sub>Grok</sub></a></td>
+<td colspan="1"></td>
 </tr>
 <tr>
 <td colspan="9"><sub>Multi-agent systems · Context engineering · Agent memory · Guardrails · Human-in-the-loop · LangSmith · RAGAS</sub></td>
@@ -94,10 +96,11 @@ Smaller, faster models with measured throughput and latency<br>
 <td align="center" width="10%"><a href="https://scikit-learn.org/stable/"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="28" height="28"><br><sub>scikit&#8209;learn</sub></a></td>
 <td align="center" width="10%"><a href="https://qwen.readthedocs.io/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/qwen-color.svg" alt="Qwen" width="28" height="28"><br><sub>Qwen</sub></a></td>
 <td align="center" width="10%"><a href="https://www.llama.com/docs/"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/meta-color.svg" alt="Llama" width="28" height="28"><br><sub>Llama</sub></a></td>
-<td colspan="2"></td>
+<td align="center" width="10%"><a href="https://ai.google.dev/gemma/docs"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemma-color.svg" alt="Gemma" width="28" height="28"><br><sub>Gemma</sub></a></td>
+<td colspan="1"></td>
 </tr>
 <tr>
-<td colspan="9"><sub>LiteLLM · GGUF · KV cache · AWQ / 4-bit · LoRA / QLoRA</sub></td>
+<td colspan="9"><sub>Open-source models: Llama · Qwen · Gemma · Falcon · BERT<br>LiteLLM · GGUF · KV cache · AWQ / 4-bit · LoRA / QLoRA</sub></td>
 </tr>
 <tr>
 <td rowspan="2"><b>Data</b></td>
