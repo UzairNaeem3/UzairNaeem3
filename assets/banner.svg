@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Uzair Naeem, AI Engineer">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#1f3a5f"/></linearGradient></defs>
+<style>text{font-family:Segoe UI,Helvetica,Arial,sans-serif}.l{stroke:#4f8fd0;stroke-width:1.5;opacity:.35;stroke-dasharray:6 8;animation:f 2.5s linear infinite}.n{fill:#7cc4ff;animation:p 3s ease-in-out infinite}@keyframes f{to{stroke-dashoffset:-28}}@keyframes p{50%{opacity:.35}}</style>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<line class="l" x1="850" y1="80" x2="960" y2="55"/>
+<line class="l" x1="850" y1="80" x2="960" y2="118"/>
+<line class="l" x1="850" y1="80" x2="960" y2="182"/>
+<line class="l" x1="850" y1="80" x2="960" y2="245"/>
+<line class="l" x1="850" y1="150" x2="960" y2="55"/>
+<line class="l" x1="850" y1="150" x2="960" y2="118"/>
+<line class="l" x1="850" y1="150" x2="960" y2="182"/>
+<line class="l" x1="850" y1="150" x2="960" y2="245"/>
+<line class="l" x1="850" y1="220" x2="960" y2="55"/>
+<line class="l" x1="850" y1="220" x2="960" y2="118"/>
+<line class="l" x1="850" y1="220" x2="960" y2="182"/>
+<line class="l" x1="850" y1="220" x2="960" y2="245"/>
+<line class="l" x1="960" y1="55" x2="1070" y2="55"/>
+<line class="l" x1="960" y1="55" x2="1070" y2="118"/>
+<line class="l" x1="960" y1="55" x2="1070" y2="182"/>
+<line class="l" x1="960" y1="55" x2="1070" y2="245"/>
+<line class="l" x1="960" y1="118" x2="1070" y2="55"/>
+<line class="l" x1="960" y1="118" x2="1070" y2="118"/>
+<line class="l" x1="960" y1="118" x2="1070" y2="182"/>
+<line class="l" x1="960" y1="118" x2="1070" y2="245"/>
+<line class="l" x1="960" y1="182" x2="1070" y2="55"/>
+<line class="l" x1="960" y1="182" x2="1070" y2="118"/>
+<line class="l" x1="960" y1="182" x2="1070" y2="182"/>
+<line class="l" x1="960" y1="182" x2="1070" y2="245"/>
+<line class="l" x1="960" y1="245" x2="1070" y2="55"/>
+<line class="l" x1="960" y1="245" x2="1070" y2="118"/>
+<line class="l" x1="960" y1="245" x2="1070" y2="182"/>
+<line class="l" x1="960" y1="245" x2="1070" y2="245"/>
+<line class="l" x1="1070" y1="55" x2="1145" y2="115"/>
+<line class="l" x1="1070" y1="55" x2="1145" y2="185"/>
+<line class="l" x1="1070" y1="118" x2="1145" y2="115"/>
+<line class="l" x1="1070" y1="118" x2="1145" y2="185"/>
+<line class="l" x1="1070" y1="182" x2="1145" y2="115"/>
+<line class="l" x1="1070" y1="182" x2="1145" y2="185"/>
+<line class="l" x1="1070" y1="245" x2="1145" y2="115"/>
+<line class="l" x1="1070" y1="245" x2="1145" y2="185"/>
+<circle class="n" cx="850" cy="80" r="8" style="animation-delay:0.0s"/>
+<circle class="n" cx="850" cy="150" r="8" style="animation-delay:0.4s"/>
+<circle class="n" cx="850" cy="220" r="8" style="animation-delay:0.8s"/>
+<circle class="n" cx="960" cy="55" r="8" style="animation-delay:1.2s"/>
+<circle class="n" cx="960" cy="118" r="8" style="animation-delay:1.6s"/>
+<circle class="n" cx="960" cy="182" r="8" style="animation-delay:0.0s"/>
+<circle class="n" cx="960" cy="245" r="8" style="animation-delay:0.4s"/>
+<circle class="n" cx="1070" cy="55" r="8" style="animation-delay:0.8s"/>
+<circle class="n" cx="1070" cy="118" r="8" style="animation-delay:1.2s"/>
+<circle class="n" cx="1070" cy="182" r="8" style="animation-delay:1.6s"/>
+<circle class="n" cx="1070" cy="245" r="8" style="animation-delay:0.0s"/>
+<circle class="n" cx="1145" cy="115" r="8" style="animation-delay:0.4s"/>
+<circle class="n" cx="1145" cy="185" r="8" style="animation-delay:0.8s"/>
+<text x="60" y="118" font-size="62" font-weight="700" fill="#fff">Uzair Naeem</text>
+<text x="62" y="172" font-size="30" font-weight="600" fill="#7cc4ff">AI Engineer</text>
+<text x="62" y="214" font-size="23" fill="#d6e4f5">Agentic AI  ·  RAG  ·  LLM Inference</text>
+<text x="62" y="252" font-size="19" fill="#9fb4cf">Open Source Contributor  ·  Lugano, Switzerland</text></svg>
