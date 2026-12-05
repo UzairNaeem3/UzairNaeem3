@@ -18,33 +18,27 @@ I build AI systems end to end, from serving open models to shipping agents and R
 
 ## 🧩 Highlights
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3>🏢 Enterprise AI</h3>
-Leading a private AI platform with multi-agent workflows, MCP connectors and permission-aware RAG.
-</td>
-<td width="33%" valign="top">
-<h3>🧪 <a href="https://github.com/UzairNaeem3/AI-Architects_Lab">AI-Architects Lab</a></h3>
-Rebuilding landmark deep learning papers from scratch in PyTorch.
-</td>
-<td width="33%" valign="top">
-<h3>🏆 Neural Wave 2026</h3>
-Led a team of 4 rebuilding legacy insurance logic in Python with 95%+ exact-match accuracy.
-</td>
-</tr>
-</table>
+| Highlight | What I did |
+|:--|:--|
+| **🏢 Enterprise AI platform** | Private ChatGPT-style platform. I own the architecture and lead a team of 5 |
+| **📚 Large-scale RAG** | 16TB pipeline with semantic chunking, hybrid search and per-department access |
+| **🎙️ Voice AI agents** | Vapi and LangGraph workflows that automate outbound business calls |
+| **🧠 Fine-tuning and inference** | LoRA / QLoRA, AWQ and 4-bit quantization, throughput and latency benchmarks |
 
-## ⚙️ How I build
+## ⚙️ How I think about building agents
 
-```mermaid
-flowchart LR
-  A[Company data] --> B[Hybrid RAG]
-  B --> C[Agents + MCP tools]
-  M[Open and API models] --> C
-  C --> D[Guardrails + human approval]
-  D --> E[Product]
-```
+<p align="center"><img src="assets/harness.svg" alt="My blueprint for a modern agent harness" width="100%"></p>
+
+## 🧪 Learning in public
+
+[**AI-Architects Lab**](https://github.com/UzairNaeem3/AI-Architects_Lab): rebuilding landmark deep learning papers from scratch in PyTorch.
+
+- ✅ CNNs, attention and Transformers
+- 🔄 BERT and Mixture-of-Experts
+
+## 🗺️ Journey
+
+<p align="center"><img src="assets/journey.svg" alt="My journey" width="100%"></p>
 
 ## 🛠️ Tech stack
 
@@ -56,3 +50,6 @@ flowchart LR
 
 **Cloud and DevOps**<br>
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+
+**AI dev tools**<br>
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge) ![Cursor](https://img.shields.io/badge/Cursor-222222?style=for-the-badge) ![Codex](https://img.shields.io/badge/Codex-10A37F?style=for-the-badge) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6E40C9?style=for-the-badge)
