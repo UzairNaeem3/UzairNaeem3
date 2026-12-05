@@ -59,14 +59,77 @@ Smaller, faster models with measured throughput and latency<br>
 
 ## 🛠️ Tech stack
 
-**Agents and LLMs**<br>
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-444444?style=for-the-badge&logo=modelcontextprotocol&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-5B3CC4?style=for-the-badge) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-B8860B?style=for-the-badge&logo=huggingface&logoColor=white)
+<p><b>Agents and LLMs</b></p>
+<table>
+<tr>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/langgraph/1C3C3C/7FD6C2" alt="LangGraph" width="40" height="40"><br><sub>LangGraph</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/langchain-color.svg" alt="LangChain" width="40" height="40"><br><sub>LangChain</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/modelcontextprotocol/181717/ffffff" alt="MCP" width="40" height="40"><br><sub>MCP</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/llamaindex-color.svg" alt="LlamaIndex" width="40" height="40"><br><sub>LlamaIndex</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" alt="Claude" width="40" height="40"><br><sub>Claude</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/gemini-color.svg" alt="Gemini" width="40" height="40"><br><sub>Gemini</sub></td>
+</tr>
+</table>
 
-**Backend and data**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<p><b>Inference and ML</b></p>
+<table>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/vllm-color.svg" alt="vLLM" width="40" height="40"><br><sub>vLLM</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/ollama/181717/ffffff" alt="Ollama" width="40" height="40"><br><sub>Ollama</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/huggingface-color.svg" alt="Hugging Face" width="40" height="40"><br><sub>Hugging Face</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="40" height="40"><br><sub>PyTorch</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="40" height="40"><br><sub>scikit-learn</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/qwen-color.svg" alt="Qwen" width="40" height="40"><br><sub>Qwen</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/meta-color.svg" alt="Llama" width="40" height="40"><br><sub>Llama</sub></td>
+</tr>
+</table>
 
-**Cloud and DevOps**<br>
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+<p><b>Backend, data and frontend</b></p>
+<table>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/python/python-original.svg" alt="Python" width="40" height="40"><br><sub>Python</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="40" height="40"><br><sub>FastAPI</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/django/092E20/44B78B" alt="Django" width="40" height="40"><br><sub>Django</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/flask/181717/ffffff" alt="Flask" width="40" height="40"><br><sub>Flask</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/celery/37814A/6FCF97" alt="Celery" width="40" height="40"><br><sub>Celery</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/apacheairflow/apacheairflow-original.svg" alt="Airflow" width="40" height="40"><br><sub>Airflow</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40"><br><sub>PostgreSQL</sub></td>
+</tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"><br><sub>MySQL</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/redis/redis-original.svg" alt="Redis" width="40" height="40"><br><sub>Redis</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/qdrant/DC244C/FF5C7C" alt="Qdrant" width="40" height="40"><br><sub>Qdrant</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/googlebigquery/669DF6/669DF6" alt="BigQuery" width="40" height="40"><br><sub>BigQuery</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/react/react-original.svg" alt="React" width="40" height="40"><br><sub>React</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"><br><sub>TypeScript</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="40" height="40"><br><sub>Streamlit</sub></td>
+</tr>
+</table>
 
-**AI dev tools**<br>
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge) ![Cursor](https://img.shields.io/badge/Cursor-222222?style=for-the-badge) ![Codex](https://img.shields.io/badge/Codex-10A37F?style=for-the-badge) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-6E40C9?style=for-the-badge)
+<p><b>Cloud and DevOps</b></p>
+<table>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azure/azure-original.svg" alt="Azure" width="40" height="40"><br><sub>Azure</sub></td>
+<td align="center" width="96"><img src="https://skillicons.dev/icons?i=aws&theme=dark" alt="AWS" width="40" height="40"><br><sub>AWS</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" width="40" height="40"><br><sub>Google Cloud</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"><br><sub>Docker</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="40" height="40"><br><sub>GitHub Actions</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" width="40" height="40"><br><sub>Azure DevOps</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/grafana/grafana-original.svg" alt="Grafana" width="40" height="40"><br><sub>Grafana</sub></td>
+</tr>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="40" height="40"><br><sub>Prometheus</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/sentry/362D59/B4A7E5" alt="Sentry" width="40" height="40"><br><sub>Sentry</sub></td>
+</tr>
+</table>
+
+<p><b>AI dev tools</b></p>
+<table>
+<tr>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claudecode-color.svg" alt="Claude Code" width="40" height="40"><br><sub>Claude Code</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/cursor/181717/ffffff" alt="Cursor" width="40" height="40"><br><sub>Cursor</sub></td>
+<td align="center" width="96"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/codex-color.svg" alt="Codex" width="40" height="40"><br><sub>Codex</sub></td>
+<td align="center" width="96"><img src="https://cdn.simpleicons.org/githubcopilot/181717/ffffff" alt="GitHub Copilot" width="40" height="40"><br><sub>GitHub Copilot</sub></td>
+</tr>
+</table>
+
