@@ -47,7 +47,7 @@ Smaller, faster models with measured throughput and latency<br>
 
 ## ⚙️ How I think about building agents
 
-<p align="center"><a href="https://uzairnaeem3.github.io/UzairNaeem3/"><img src="assets/harness.svg" alt="My agent harness" width="100%"></a></p>
+<p align="center"><a href="https://uzairnaeem3.github.io/UzairNaeem3/"><img src="assets/harness-orbit.svg" alt="My agent harness" width="100%"></a></p>
 <p align="center"><a href="https://uzairnaeem3.github.io/UzairNaeem3/">Open the interactive version</a></p>
 
 ## 🧪 Learning in public
